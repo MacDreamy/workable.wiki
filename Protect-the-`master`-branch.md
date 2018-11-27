@@ -22,7 +22,9 @@ $ chmod +x .git/hooks/pre-commit
 
 To disable fast-forward merges you must also add following option to your .git/config file:
 
+```bash
 [branch "master"]
     mergeoptions = --no-ff
+```
 
 If you want also protect master branch on your remote, check this answer: How to restrict access to master branch on git
