@@ -1,3 +1,5 @@
+[How do you convert a Rails 5 API app to a rails app that can act as both API and app?](https://stackoverflow.com/questions/36669981/how-do-you-convert-a-rails-5-api-app-to-a-rails-app-that-can-act-as-both-api-and)
+
 I ran into this same problem and I believe I've solved it. I was hoping to find a simple rails generator to convert it, but unless I've missed something it's not that easy. However, rails does make it easier than doing it totally manually.
 
 The key is that the rails new command can be used on an existing app. Note that this answer assumes you know how to use git and are using it on the existing app.
