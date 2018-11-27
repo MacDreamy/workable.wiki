@@ -6,8 +6,11 @@ First and most importantly, make a new branch. This serves two functions, 1) so 
 
 In the terminal, from the directory of the app you want to change from API only to standard. Run the following commands to go up one directory and then have rails write a new project over your existing one. Use the same options on the second command that you used when creating your app initially. For example, for me I replaced [options] below with -d postgresql --skip-turbolinks --skip-spring -T because those are the options I used when creating my app. I'm using the --skip-bundle flag because it might change your Gemfile more than you want it too and you'll probably want to change some of it back before bundling.
 
+```bash
 $ cd ..
 $ rails new your_app_name --skip-bundle [options] 
+```
+
 Now rails is going to go through it's usual process of creating all the files for a new app, but this time it's going to skip almost all of them because they're already there. It will stop on each one on which there is a conflict, and that's where you'll need to analyze the conflicts one-by-one.
 
 Here's what worked for me on the conflicted files:
